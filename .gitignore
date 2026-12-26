@@ -1,0 +1,32 @@
+# Built artifacts
+*.iml
+.gradle/
+build/
+.kotlin/
+/captures
+.externalNativeBuild
+.cxx
+
+# IDE
+.idea/
+.DS_Store
+
+# Local config & signing secrets — never publish these
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# Release attachments and developer-only files
+/release-assets/
+*.apk
+*.aab
+*.apks
+*.idsig
+*.p12
+*.pem
+.env
+.env.*
+*.log
+*.hprof
+__pycache__/

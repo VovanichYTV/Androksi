@@ -1,0 +1,36 @@
+name: Ошибка в Androksi
+description: Проблема с подключением, обновлением или экраном приложения
+title: "[Ошибка] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Отчёт будет виден всем. Уберите из него секреты, ссылки прокси, домены личных Worker, токены, адреса и данные переписки.
+  - type: input
+    id: version
+    attributes:
+      label: Версии Androksi и Android
+      placeholder: Androksi 2.1.0, Android 15
+    validations:
+      required: true
+  - type: dropdown
+    id: network
+    attributes:
+      label: В какой сети возникает проблема
+      options:
+        - Wi-Fi
+        - Мобильная сеть
+        - В обеих
+        - Не зависит от сети
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как воспроизвести
+      description: Какие действия вы выполнили, какого результата ожидали и что увидели?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Диагностика
+      description: Для проблем со связью укажите результат проверок «Сообщения» и «Медиа и файлы». Полный журнал прикладывать не нужно.

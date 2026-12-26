@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="286" viewBox="0 0 1120 286" role="img" aria-labelledby="title description">
+  <title id="title">Androksi</title>
+  <desc id="description">Локальный MTProto-прокси для Telegram на Android</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2=".38">
+      <stop stop-color="#081424"/><stop offset=".56" stop-color="#0C3055"/><stop offset="1" stop-color="#00676C"/>
+    </linearGradient>
+    <clipPath id="bounds"><rect width="1120" height="286" rx="32"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1120" height="286" fill="url(#sky)"/>
+    <g fill="none" stroke="#62f3dc" stroke-width="1.7" opacity=".19">
+      <circle cx="981" cy="142" r="87"/><circle cx="981" cy="142" r="118"/>
+      <circle cx="981" cy="142" r="152"/><circle cx="981" cy="142" r="190"/>
+      <circle cx="981" cy="142" r="232"/><circle cx="981" cy="142" r="278"/>
+    </g>
+    <g transform="translate(60 71) scale(4)">
+      <path fill="#176cef" d="M11 0H25Q36 0 36 11V25Q36 36 25 36H11Q0 36 0 25V11Q0 0 11 0Z"/>
+      <path fill="#8cf6df" d="M12 23L23 13L17 27L15 22Z"/>
+      <path fill="white" d="M6 24L17 7Q18 5.5 19 7L30 24Q30.5 26 28 25L22 23L18 15L14 23L8 25Q5.5 26 6 24Z"/>
+    </g>
+    <g font-family="Segoe UI, DejaVu Sans, sans-serif">
+      <text x="244" y="139" fill="#f3f8ff" font-weight="700" font-size="80" letter-spacing="-3">Androksi</text>
+      <text x="248" y="194" font-size="27" fill="#c6def4">MTProto для Telegram на Android</text>
+    </g>
+    <circle cx="981" cy="142" r="66" fill="#61f0cd"/>
+    <path d="M981 113V144 M965 121A28 28 0 1 0 997 121" fill="none" stroke="#082a48" stroke-width="6.5" stroke-linecap="round"/>
+  </g>
+</svg>
